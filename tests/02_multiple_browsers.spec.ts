@@ -1,4 +1,4 @@
-import {chromium,firefox,webkit} from '@playwright/test';
+import {chromium} from '@playwright/test';
 
 async function multiuserTest(){
 let browser = await chromium.launch({headless:false});
