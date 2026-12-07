@@ -2,6 +2,10 @@
 # Command Code agent config
 .commandcode/
 
+# Vercel
+.vercel/
+.vercel-token
+
 # Playwright
 node_modules/
 /test-results/
