@@ -6,6 +6,9 @@
 .vercel/
 .vercel-token
 
+# Environment
+.env
+
 # Playwright
 node_modules/
 /test-results/
