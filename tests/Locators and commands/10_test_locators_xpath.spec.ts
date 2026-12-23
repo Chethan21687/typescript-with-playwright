@@ -2,7 +2,7 @@ import {test,expect,type Locator} from '@playwright/test';
 
 test('Verify the xpath for the Cura website',async ({page})=>{
 
-    test.use
+    
 
     await page.goto('https://katalon-demo-cura.herokuapp.com/',{
           referer:"https://www.google.com",
