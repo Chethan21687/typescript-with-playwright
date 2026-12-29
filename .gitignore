@@ -16,3 +16,8 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+# Generated reports
+/allure-results/
+/allure-report/
+/tests/reports/
